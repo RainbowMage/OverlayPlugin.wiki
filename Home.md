@@ -100,7 +100,7 @@ http://html-color-codes.info/japanese/
 
     { text: "名前", width: "20%", align: "center" }
 
-と指定すればいいわけです。
+と指定します。
 
 #### データ項目
 
@@ -109,6 +109,10 @@ http://html-color-codes.info/japanese/
 text にミニパースウィンドウで指定するタグ（`{Job}` や `{encdps}` など）が使用できます。
 
 ヘッダでセルを結合させた場合は、その場所に結合した分だけのデータを入力する必要があるので注意してください。
+
+例： プレイヤー名に「さん」を付けて表示（幅20%、左構え）
+
+    { text: "{name}さん", width: "20%", align: "left" }
 
 #### 注意
 
