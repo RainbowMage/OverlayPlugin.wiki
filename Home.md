@@ -1,4 +1,4 @@
-## default.html の編集の仕方
+## default.html の編集のしかた
 
 ### フォントの大きさを変える
 
