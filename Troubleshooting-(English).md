@@ -1,6 +1,6 @@
 ### Mismatch of the running mode
 
-This plugin will not work when plugin's architecture are not corresponded ACT's the running mode.
+This plugin will not work when plugin's target architecture are not corresponded ACT's the running mode.
 
 | ACT's version | OS type | Running mode |
 |---------------|---------|--------------|
