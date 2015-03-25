@@ -51,7 +51,7 @@ document.addEventListener("onOverlayDataUpdate", function (eventArg) {
         * Keys (string): ACT tags.
         * Values (string): Value of the tag.
 * `isActive` (boolean)
-    * The boolean value wheter the player is combatting or not.
+    * The boolean value whether the player is combatting or not.
 
 #### Spell timer overlay
 
