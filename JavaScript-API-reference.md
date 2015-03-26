@@ -14,7 +14,7 @@ You can receive the message by subscribing `onMessageReceive` event.
 
 ### `OverlayPluginApi.broadcastMessage(message)` function
 
-Sends the message to entire overlays.
+Sends the message to entire overlays (including sender itself).
 
 You can receive the message by subscribing `onMessageReceive` event.
 
@@ -77,7 +77,7 @@ This event occurs when the overlay setting has changed.
 
 ### `onMessageReceive` event
 
-This event occurs when the overlay received the message from other overlay using `OverlayPluginApi.sendMessage` function or `OverlayPluginApi.broadcastMessage` function.
+This event occurs when the overlay received the message from overlay using `OverlayPluginApi.sendMessage` function or `OverlayPluginApi.broadcastMessage` function.
 
 `detail` property of the event argument have values listed below:
 
