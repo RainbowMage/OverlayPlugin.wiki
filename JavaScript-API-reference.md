@@ -7,7 +7,7 @@ Sends the message to the specified overlay.
 You can receive the message by subscribing `onMessageReceive` event.
 
 * Parameters
-    * `target` (string): Overlay name which receive the message.
+    * `target` (string): Name of the overlay which receive the message.
     * `message` (string): Message to send.
 * Returns
     * Nothing.
