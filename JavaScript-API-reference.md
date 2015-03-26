@@ -82,4 +82,4 @@ This event occurs when the overlay received the message from other overlay using
 `detail` property of the event argument have values listed below:
 
 * `message` (string)
-    * Message from the other overlays.
+    * Received message.
